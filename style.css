@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+html, body{
+    height: 100%;
+}
+body{
+    background: grey;
+    color: burlywood;
+    place-items: center;
+    display: flex;
+    justify-content: center;
+    
+}
+.avatar{
+    border-radius: 50%;
+    height: 200px;
+    object-fit: cover;
+    
+    
+}
+h2{
+    margin: 10px;
+    font-size: 28px;
+}
+
+.btn{
+    /* background: grey; */
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+.btn:hover{
+    color: #ea8383;
+}
+.btn:active {
+  transform: translateY(1px); 
+  /* DE: Button wirkt gedrückt. 
+     AR: الزر بيبان كأنه مضغوط لتحت. */
+}
+h2, span, p, footer{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.card{
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.42);
+    text-align: center;
+    background-color: #918787;
+    border: 5px;
+}
